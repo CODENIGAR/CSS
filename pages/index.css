@@ -1,0 +1,125 @@
+* {
+    word-spacing: 2px;
+    text-align: justify;
+}
+
+html {
+    background-image: linear-gradient(#DFD0B8, #948979);
+    color: #575f6c;
+    font-family: "Cormorant Upright", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.top {
+    text-align: center;
+    font-size: 50px;
+    text-shadow: 1px 1px 2px;
+}
+
+#p1 {
+    text-shadow: 1px 1px 2px;
+}
+
+p {
+    font-size: 20px;
+}
+
+li {
+    font-size: 20px;
+}
+
+.hr {
+  border: 1px dashed; 
+  height: 2px; 
+  background-color: #333; 
+  margin: 1rem 0; 
+}
+
+#p1 {
+    text-align: center;
+    font-size: 2em;
+}
+
+#about {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 2em;
+}
+
+#topics {
+    text-decoration: underline;
+    font-size: 2em;
+}
+
+#styling {
+    text-decoration: underline;
+    font-size: 2em;
+}
+
+#image {
+    text-decoration: underline;
+    font-size: 2em;
+}
+
+a {
+    text-decoration: none;
+    color:#575f6c;
+}
+
+img {
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 5px;
+    border-color: grey;
+}
+
+#sampletable {
+    text-decoration: underline;
+    font-size: 2em;
+}
+
+table {
+margin-left: auto;
+margin-right: auto;
+margin: 0 auto;
+  width: 50%;
+}
+
+caption {
+    font-size:xx-large;
+}
+
+th {
+    height: 70px;
+    font-size: 25px;
+}
+
+tr {
+    height: 70px;
+background-color: bisque;
+}
+
+td {
+background-color: beige;
+font-size: 25px;
+}
+
+#sampleform {
+    text-decoration: underline;
+    font-size: 2em;
+}
+
+.form {
+    background-color: tan;
+    display: block;
+    margin-right: 1300px;
+    border-style: dotted
+}
+
+#comms {
+background-color: tan;
+    display: block;
+    margin-right: 1300px;
+    border-style: dotted ;
+}
